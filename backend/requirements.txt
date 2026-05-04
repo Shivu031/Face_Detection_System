@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+cryptography
+psycopg2-binary
+python-multipart
+pillow
+face_recognition
+numpy
+python-dotenv
+imageio 
+imageio-ffmpeg
